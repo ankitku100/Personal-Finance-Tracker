@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background: #007bff;
+    color: #fff;
+    padding: 15px;
+    text-align: center;
+}
+.dashboard {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0;
+}
+.dashboard div {
+    padding: 10px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.history ul {
+    list-style: none;
+    padding: 0;
+}
+.history li {
+    background: white;
+    margin: 5px 0;
+    padding: 8px;
+    display: flex;
+    justify-content: space-between;
+    border-left: 4px solid green;
+}
+.history li.expense {
+    border-color: red;
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Finance Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>💰 Personal Finance Tracker</h1>
+    </header>
+    <main>
+        <section class="dashboard">
+            <div class="balance">Balance: ₹<span id="balance">0</span></div>
+            <div class="income">Income: ₹<span id="income">0</span></div>
+            <div class="expense">Expense: ₹<span id="expense">0</span></div>
+        </section>
+
+        <section class="form-section">
+            <input type="text" id="desc" placeholder="Description">
+            <input type="number" id="amount" placeholder="Amount">
+            <select id="type">
+                <option value="income">Income</option>
+                <option value="expense">Expense</option>
+            </select>
+            <button id="add">Add Transaction</button>
+        </section>
+
+        <section class="history">
+            <h2>Transaction History</h2>
+            <ul id="transaction-list"></ul>
+        </section>
+
+        <section class="charts">
+            <canvas id="expenseChart"></canvas>
+        </section>
+    </main>
+
+    <script src="libs/chart.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
